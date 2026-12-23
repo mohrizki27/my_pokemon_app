@@ -34,9 +34,11 @@ class Pokemon extends StatelessWidget {
                 itemCount: listPokemon.length,
                 itemBuilder: (context, index) {
                     return Container(
+                        padding: EdgeInsets.all(20),
                         child: Text(
-                            listPokemon[index]
-                            )
+                            listPokemon[index],
+                            style: TextStyle(fontSize: 20),
+                        ),
                     );
                 },
             ),
