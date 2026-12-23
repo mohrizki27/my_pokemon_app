@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:my_pokemon_app/src/pokemon.dart';
+import 'package:my_pokemon_app/src/page/pokemon2.dart';
 
 void main() {
   // runApp(const MyApp());
@@ -17,7 +17,7 @@ class MyAppNew extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
 
       ),
-      home: Pokemon(),
+      home: Pokemon2(),
     );
   }
 }
